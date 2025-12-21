@@ -1,0 +1,36 @@
+<?php 
+
+return $categories = [
+    ['id' => 1,  'parent_id' => null, 'title' => 'Clothing'],
+    ['id' => 2,  'parent_id' => 1,    'title' => 'Shirts'],
+    ['id' => 3,  'parent_id' => 1,    'title' => 'Pants'],
+    ['id' => 4,  'parent_id' => 1,    'title' => 'Jackets'],
+    ['id' => 5,  'parent_id' => 2,    'title' => 'T-Shirts'],
+    ['id' => 6,  'parent_id' => 2,    'title' => 'Dress Shirts'],
+    ['id' => 7,  'parent_id' => 3,    'title' => 'Jeans'],
+    ['id' => 8,  'parent_id' => 3,    'title' => 'Chinos'],
+    ['id' => 9,  'parent_id' => 4,    'title' => 'Leather Jackets'],
+    ['id' => 10, 'parent_id' => 4,    'title' => 'Windbreakers'],
+
+    ['id' => 11, 'parent_id' => null, 'title' => 'Electronics'],
+    ['id' => 12, 'parent_id' => 11,   'title' => 'Computers'],
+    ['id' => 13, 'parent_id' => 11,   'title' => 'Phones'],
+    ['id' => 14, 'parent_id' => 11,   'title' => 'Cameras'],
+    ['id' => 15, 'parent_id' => 12,   'title' => 'Laptops'],
+    ['id' => 16, 'parent_id' => 12,   'title' => 'Desktops'],
+    ['id' => 17, 'parent_id' => 13,   'title' => 'Smartphones'],
+    ['id' => 18, 'parent_id' => 13,   'title' => 'Feature Phones'],
+    ['id' => 19, 'parent_id' => 14,   'title' => 'DSLR'],
+    ['id' => 20, 'parent_id' => 14,   'title' => 'Mirrorless'],
+
+    ['id' => 21, 'parent_id' => null, 'title' => 'Home & Kitchen'],
+    ['id' => 22, 'parent_id' => 21,   'title' => 'Furniture'],
+    ['id' => 23, 'parent_id' => 21,   'title' => 'Appliances'],
+    ['id' => 24, 'parent_id' => 21,   'title' => 'Decor'],
+    ['id' => 25, 'parent_id' => 22,   'title' => 'Beds'],
+    ['id' => 26, 'parent_id' => 22,   'title' => 'Sofas'],
+    ['id' => 27, 'parent_id' => 23,   'title' => 'Refrigerators'],
+    ['id' => 28, 'parent_id' => 23,   'title' => 'Microwaves'],
+    ['id' => 29, 'parent_id' => 24,   'title' => 'Wall Art'],
+    ['id' => 30, 'parent_id' => 24,   'title' => 'Vases'],
+];

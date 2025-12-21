@@ -1,0 +1,130 @@
+1. Verilən string dəyərin içərisindəki hərfləri tərsinə qaytaran funksiya yaradın
+    Nümunə:
+        custom_str_reverse("salam"); istifadə etdikdə malas sözünü qaytarsın
+        
+2. array_combine istifadə etmədən 2 list massivi kombinasiya edən funksiya yaradın
+    Nümunə:
+        custom_array_combine(['ad', 'soyad'], ['John', 'Doe']); yazdıqda ['ad' => 'John', 'soyad' => 'Doe'] qaytarsın.
+        
+3. aldığı say arqumentlərinə görə əlifbadakı hərflərdən söz yaradan funksiya yaradın
+    Nümunə:
+        make_str_from_digit(16, 8, 16) yazdıqda php qaytarmalıdır,
+        make_str_from_digit(19, 1, 12, 1, 13) yazdıqda salam qaytarmalıdır
+        
+4. verilən tarix dəyərini Azərbaycan, İngilis və seçiminizə görə Rus dilinə çevirən funksiya yazın
+    Nümunə:
+        date_converter('01/12/2025', 'az'); yazdıqda 1 Dekabr 2025
+        date_converter('01/12/2025', 'en'); yazdıqda 1 December 2025 yazsın
+        
+5. aşağıdakı massiv dəyəri rekursiv funksiya yaradaraq ağac halına gətirin
+    $kateqoriyalar = [
+        [
+            'id' => 1,
+            'parent_id' => null,
+            'title' => 'Geyim'
+        ],
+        [
+            'id' => 2,
+            'parent_id' => 1,
+            'title' => 'Salvar'
+        ],
+        [
+            'id' => 3,
+            'parent_id' => 1,
+            'title' => 'Koynek'
+        ],
+        [
+            'id' => 4,
+            'parent_id' => null,
+            'title' => 'Texnika'
+        ],
+        [
+            'id' => 5,
+            'parent_id' => 4,
+            'title' => 'Komputer'
+        ]
+    ];
+    
+    Gözlənilən nəticə:
+    
+    $rekursiya = [
+        [
+            'id' => 1,
+            'title' => 'Geyim',
+            'children' => [
+                [
+                    'id' => 2,
+                    'title' => 'Salvar',
+                    'children' => []
+                ],
+                [
+                    'id' => 3,
+                    'title' => 'Koynek',
+                    'children' => []
+                ]
+            ]
+        ],
+        [
+            'id' => 4,
+            'title' => 'Texnika',
+            'children' => [
+                [
+                    'id' => 5,
+                    'title' => 'Komputer',
+                    'children' => []
+                ]
+            ]
+        ]
+    ];
+    
+6. massivə məlumat edən funksiya yaradın. 
+    tələblər:
+        1. massivə maksimum 10 dəyər sığmalıdır
+        2. əgər 11-ci məlumat əlavə olunarsa cari məlumatların içindən ilki ləğv etsin.
+        3. Hər son məlumat üçün ilk məlumatı silsin
+        
+    nümunə:
+    
+        $saylar = [];
+        
+        custom_array_queue($saylar, 1);
+        ..
+        custom_array_queue($saylar, 10);
+        
+        bura qədər yazdırda saylar içində 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 olmalıdır.
+        
+        əgər
+        custom_array_queue($saylar, 11); etsəm saylar içindəki dəyərlər 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 olmalıdır
+        
+7. "Mən hal-hazırda PHP öyrənirəm" dəyərini "men_hal_hazirda_php_oyrenirem" dəyərinə çevirən funksiya yazın.
+8. verilən massivdə hansı sayların neçə dəfə istifadə olunduğunu müəyyən edən funksya yazın.
+    Nümunə:
+        $saylar = [1, 3, 4, 2, 1, 5, 6, 5, 7, 5, 8, 3, 9, 1];
+        
+        yuxarıdakı məlumatlardan gözlənilən nəticə aşağıdakı kimi olmalıdır:
+        [
+            '1' => 3,
+            '2' => 1,
+            '3' => 2,
+            '4' => 1,
+            ...
+        ]
+9. avtomobilin qeydiyyat nişanına görə hansı şəhərə mənsub olduğunu müəyyən edən funksiya yazın
+    Nümunə:
+        10-CD-111 dəyərinə görə Bakı qaytarsın.
+10. massivdən aşağıdakı qaydada məlumat almaq üçün funksiya yazın
+    $user = [
+        'name' => 'John',
+        'contacts' => [
+            [
+                'type' => 'phone',
+                'content' => '994709998877'
+            ],
+            [
+                'type' => 'mail',
+                'content' => 'john@doe.com'
+            ]
+        ] 
+    ];
+    
+    echo custom_array_getter('contacts.0.content', $user); yazdıqda 994709998877 dəyərini qaytarsın
